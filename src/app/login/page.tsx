@@ -26,7 +26,7 @@ export default function Login() {
   async function handleLogin() {
     try {
       setLoginError(false);
-      const result = await updateSession({
+      await updateSession({
         username: username,
         password: password,
       }).unwrap();

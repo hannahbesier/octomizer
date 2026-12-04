@@ -1,6 +1,5 @@
 import getSessionCookie from "@/lib/getSessionCookie";
 import { prisma } from "@/lib/prisma";
-import { error } from "console";
 import { NextRequest, NextResponse } from "next/server";
 
 export async function GET(request: NextRequest) {

@@ -39,10 +39,10 @@ export default function Home() {
           <Card active={index === 0} title="Issue Edit"><p>Edit and describe issues via Markdown, setting out who is assigned to them, which project they are part of, and their defined story points and tags.</p></Card>
         </button>
         <button className="cursor-pointer flex hover:bg-hover" onClick={() => setIndex(1)}>
-          <Card active={index === 1} title="Team Board"><p>View the current issues sorted by state in your daily scrum ('To-do', 'Busy' and 'Done') and drag and drop issues to change their state.</p></Card>
+          <Card active={index === 1} title="Team Board"><p>View the current issues sorted by state in your daily scrum (To-do, Busy and Done) and drag and drop issues to change their state.</p></Card>
         </button>
         <button className="cursor-pointer flex hover:bg-hover" onClick={() => setIndex(2)}>
-          <Card active={index === 2} title="My Issues"><p>Users' specific views: current to-do and busy issues, team members.</p></Card>
+          <Card active={index === 2} title="My Issues"><p>Users` specific views: current to-do and busy issues, team members.</p></Card>
         </button>
         <button className="cursor-pointer flex hover:bg-hover" onClick={() => setIndex(3)}>
           <Card active={index === 3} title="Projects"><p>Use an explorer to organize and document your projects, features and issues in a tree-hierarchy structure.</p></Card>

@@ -1,4 +1,3 @@
-import getSessionCookie from "@/lib/getSessionCookie";
 import { prisma } from "@/lib/prisma";
 import validateOrigin from "@/lib/validateOrigin";
 import { cookies } from "next/headers";
